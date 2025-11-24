@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AppUE"
+rootProject.name = "PC02_MOVILES_20100816"
 include(":app")

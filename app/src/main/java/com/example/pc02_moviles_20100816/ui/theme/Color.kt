@@ -1,4 +1,4 @@
-package dev.lchang.appue.ui.theme
+package com.example.pc02_moviles_20100816.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
